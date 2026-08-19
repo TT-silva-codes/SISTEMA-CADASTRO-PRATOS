@@ -3,9 +3,9 @@
 include "../infra/conexao.php";
 
 $email = $_POST["email"];
-$nome = $_POST["nome"];
+$user = $_POST["user"];
 
-$sql = "INSERT INTO usuarios (email,nome) VALUES ('$email','$nome')";
+$sql = "INSERT INTO usuarios (email,user) VALUES ('$email','$user')";
 
 mysqli_query($conexao, $sql);
 
