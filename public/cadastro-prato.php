@@ -2,10 +2,10 @@
 
 include "../infra/conexao.php";
 
-$prato = $_POST["prato"];
+$prato = $_POST["nome"];
 $preco = $_POST["preco"];
 
-$sql = "INSERT INTO usuarios (prato,preco) VALUES ('$prato','$preco')";
+$sql = "INSERT INTO usuarios (nome,preco) VALUES ('$nome','$preco')";
 
 mysqli_query($conexao, $sql);
 
